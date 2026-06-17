@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Output and Models (Optional, but usually good practice. For a simple demo, maybe we want to keep model to deploy. I'll comment it out)
+# model/
+# output/
+
+.DS_Store
